@@ -1,0 +1,5 @@
+f = open("C:\\Users\\Srinivas Ryakala\\Desktop\\python\\FileHandling\\file.txt", "a")
+f.write("Hello")
+f.write("\n This is srinivas you already know")
+f.write("i am going")
+f.close()

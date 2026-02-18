@@ -1,0 +1,13 @@
+2025-12-02 12:18:03,057 - INFO - ETL started
+2025-12-02 12:18:03,057 - INFO - Extract started
+2025-12-02 12:18:03,057 - DEBUG - Raw data: [1, 2, 3]
+2025-12-02 12:18:03,058 - INFO - Extract completed
+2025-12-02 12:18:03,058 - INFO - Transform started
+2025-12-02 12:18:03,058 - DEBUG - Transformed data: [10, 20, 30]
+2025-12-02 12:18:03,058 - INFO - Transform completed
+2025-12-02 12:18:03,058 - INFO - Load started
+2025-12-02 12:18:03,058 - DEBUG - Inserting 10
+2025-12-02 12:18:03,058 - DEBUG - Inserting 20
+2025-12-02 12:18:03,058 - DEBUG - Inserting 30
+2025-12-02 12:18:03,058 - INFO - Load completed
+2025-12-02 12:18:03,058 - INFO - ETL finished
